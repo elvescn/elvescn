@@ -71,13 +71,28 @@
       "url": "https://19830920.xyz/media/files/books/鲁迅全集（鲁迅）.epub",
       "size": 12294744,
       "format": "EPUB"
+    },
+    {
+      "id": "xiyouji",
+      "title": "西游记",
+      "author": "吴承恩",
+      "file": "西游记（吴承恩）.epub",
+      "url": "https://19830920.xyz/media/files/books/西游记（吴承恩）.epub",
+      "size": 2330919,
+      "format": "EPUB"
     }
   ],
   "accessWindow": {
     "enabled": true,
     "windows": [
-      { "start": "08:00", "end": "12:00" },
-      { "start": "15:00", "end": "22:30" }
+      {
+        "start": "08:00",
+        "end": "12:00"
+      },
+      {
+        "start": "15:00",
+        "end": "21:30"
+      }
     ]
   }
 }
