@@ -1,23 +1,19 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0",
-  "apkUrl": "https://19830920.xyz/media/files/xiangceAPP/xiangce-v1.0.apk",
-  "size": 1407431,
-  "md5": "bb3024d863b38dde41a1799ba1a8d3ec",
+  "versionCode": 9,
+  "versionName": "1.01",
+  "apkUrl": "https://19830920.xyz/media/files/xiangceAPP/xiangce-v1.01.apk",
+  "size": 1410081,
+  "md5": "bc5e7ba9596bfa37f68ccfc3aeb611b3",
   "notes": [
-    "家庭相册电视版正式版发布",
-    "遥控器与手机触摸双适配，全应用仅横屏，白底大字界面",
-    "首页生日与博客更新提醒、幻灯片播放、原图下载、后台缩略图缓存与在线更新"
+    "修复电视遥控器方向键无法正确选择相册与照片的问题"
   ],
   "history": [
     {
-      "version": "1.0",
-      "versionCode": 8,
-      "date": "2026-12-28",
+      "version": "1.01",
+      "versionCode": 9,
+      "date": "2026-12-29",
       "notes": [
-        "家庭相册电视版正式版发布",
-        "遥控器与手机触摸双适配，全应用仅横屏，白底大字界面",
-        "首页生日与博客更新提醒、幻灯片播放、原图下载、后台缩略图缓存与在线更新"
+        "修复电视遥控器方向键无法正确选择相册与照片的问题"
       ]
     }
   ]
